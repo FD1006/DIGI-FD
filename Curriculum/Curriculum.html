@@ -1,10 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="description" content="Currículum">
+  <title>Currículum | Fernando Damián Ocampo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #eef1f5;
+      color: #202733;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.45;
+      padding: 28px 14px;
+    }
+    .cv {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 46px 54px;
+      box-shadow: 0 8px 30px rgba(20, 35, 55, .10);
+    }
+    .top {
+      display: grid;
+      grid-template-columns: 1fr 132px;
+      gap: 24px;
+      align-items: center;
+      padding-bottom: 24px;
+      border-bottom: 3px solid #344d70;
+    }
+    h1 {
+      color: #172b46;
+      font-size: clamp(26px, 4vw, 36px);
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .contact {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 18px;
+      font-size: 14px;
+    }
+    .photo {
+      width: 132px;
+      height: 148px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 5px;
+    }
+    .section {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 24px;
+      padding: 22px 0;
+      border-bottom: 1px solid #e1e6ed;
+    }
+    .section-title {
+      color: #344d70;
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+    .entry { margin-bottom: 15px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry h3 {
+      color: #172b46;
+      font-size: 15px;
+      margin-bottom: 1px;
+    }
+    .meta { color: #586579; font-size: 13px; margin-bottom: 4px; }
+    ul { padding-left: 18px; font-size: 13.5px; }
+    .education p, .extra p { margin-bottom: 7px; font-size: 14px; }
+    .languages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+    .languages strong { display: block; color: #172b46; }
+    .availability { font-size: 14px; }
+    footer {
+      text-align: center;
+      color: #7a8492;
+      font-size: 11px;
+      padding-top: 18px;
+    }
+    @media (max-width: 650px) {
+      body { padding: 0; background: #fff; }
+      .cv { padding: 28px 22px; box-shadow: none; }
+      .top { grid-template-columns: 1fr 92px; gap: 12px; }
+      .photo { width: 92px; height: 108px; }
+      .contact { grid-template-columns: 1fr; font-size: 12px; }
+      .section { grid-template-columns: 1fr; gap: 10px; }
+      .languages { gap: 8px; font-size: 13px; }
+    }
+    @media print {
+      @page { size: A4; margin: 12mm; }
+      body { background: #fff; padding: 0; }
+      .cv { max-width: none; padding: 0; box-shadow: none; }
+      .section, .entry { break-inside: avoid; }
+    }
+  </style>
 </head>
 <body>
+  <main class="cv">
+    <header class="top">
+      <div>
+        <h1>FERNANDO DAMIÁN OCAMPO</h1>
+        </div>
+      </div>
+    </header>
+    <section class="section">
+      <h2 class="section-title">Educación</h2>
+      <div class="education">
+        <p><strong>Centro Seim</strong><br>Grado Superior Informática | Actualmente 2026 -</p>
+        <p><strong>Centro de estudios Adultos 2000</strong><br>Graduado en Bachillerato | Argentina</p>
+        <p><strong>Centro La Inmaculada Ikastetxea</strong><br>Graduado en ESO | Hernani</p>
+      </div>
+    </section>
 
+    <section class="section">
+      <h2 class="section-title">Experiencia laboral</h2>
+      <div>
+        <article class="entry">
+          <h3>Auxiliar de producción</h3>
+          <p class="meta">Workout Events | Septiembre 2026</p>
+          <ul><li>Carga y descarga de materiales audiovisuales.</li></ul>
+        </article>
+        <article class="entry">
+          <h3>Cajero / Reponedor</h3>
+          <p class="meta">Carrofour Express | Octubre 2025</p>
+          <ul>
+            <li>Cobrar en caja y atención al cliente.</li>
+            <li>Gestionar la disponibilidad de los productos en la sala de ventas.</li>
+            <li>Preparar, hornear y hacer la reposición de artículos de pan.</li>
+            <li>Hacer una correcta reposición de la mercancía según el orden y los criterios de presentación establecidos.</li>
+            <li>Realizar la limpieza de la sala de ventas, dependencias y el entorno de la tienda.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <h3>Peón de almacén</h3>
+          <p class="meta">Adecco Outsourcing | Julio 2025</p>
+          <ul><li>Mozo de descarga y clasificado textil.</li></ul>
+        </article>
+        <article class="entry">
+          <h3>Auxiliar de cocina</h3>
+          <p class="meta">MLC Hoteles y Restauración SL | Julio 2025</p>
+          <ul><li>Limpieza.</li></ul>
+        </article>
+        <article class="entry">
+          <h3>Auxiliar de producción</h3>
+          <p class="meta">Surfilm Phoenix Slu | Noviembre 2024</p>
+          <ul><li>Carga y descarga.</li></ul>
+        </article>
+        <article class="entry">
+          <h3>Camarero</h3>
+          <p class="meta">Bar Feli | Mayo 2023 – Noviembre 2024</p>
+          <ul>
+            <li>Atención al cliente en barra.</li>
+            <li>Manejo de caja virtual.</li>
+            <li>Servicio de barra, entre otras funciones.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Idiomas</h2>
+      <div class="languages">
+        <p><strong>Castellano</strong>Nativo</p>
+        <p><strong>Inglés</strong>Nivel medio</p>
+        <p><strong>Euskera</strong>Nivel medio</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Contacto</h2>
+      <p class="availability">damocampo1@gmail.com | Teléfono: 663-46-7890</p>
+    </section>
+
+    <footer>Currículum vitae · Fernando Damián Ocampo</footer>
+  </main>
 </body>
 </html>
