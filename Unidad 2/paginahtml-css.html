@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="preconnect" href="https://fonts.google.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: "Cormorant Unicase", sans-serif;
+            font-weight: 400;
+            margin: 0;
+            padding: 0;
+            /*outline: 1px solid rgba(255, 0, 0, 0.2);*/
+            box-sizing: border-box;
+        }
+
+        li {
+            list-style-type: none;
+            margin: 5px;
+        }
+
+        main div * {
+            width: fit-content;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            width: 10%;
+        }
+
+        /*cuerpo y html: margen y padding 0 y alto automatico*/
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: auto;
+            background-color: #D5B048 ;
+    
+        }
+
+        /*header y main: colocarlos uno al lado del otro flotando a la izquierda y ocupar el 90% de la altura*/
+        header,
+        main {
+            padding: 20px;
+            float: left;
+            height: 90%;
+        }
+
+        header {
+            font-family: "Shadows Into Light
+", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            text-align: center;
+            font-size: large;
+            color: #5ba8f3;
+        }
+
+        /*main: ocupa el 90%  de la pantalla*/
+        main {
+            width: 90%;
+        }
+
+        /*secciones dentro del main: ancho 100%, alto automatico y espacio interior 10px*/
+        main div {
+            width: 100%;
+            height: auto;
+            padding: 10px;
+        }
+
+        /*footer: colocar debajo de header y main, clear:both (para que no flote) y ocupar todo el ancho*/
+        footer {
+            clear: both;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /*parrafos: adaptar su ancho al contenido: width: fit-content*/
+        p {
+            width: fit-content;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        footer li {
+            display: inline;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre%20mi">Sobre mi</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="sobre-mi">
+            <p>Soy <strong>Fernando Damian Ocampo</strong>, alumno del Centro SEIM.</p>
+            <p>Curso un Grado Superior en 1&ordm; de <strong>Administración de Sistemas Informáticos en Red.</strong></p>
+        </div>
+        <div id="experiencia">
+            <h1>Experiencias</h1>
+            <ul>
+                <li>
+                    <h3>Experiencia n&ordm; 1</h3>
+                    <p>Diseño de página Maquina expendedora</p>
+                    <p>Durante 2 semanas</p>
+                    <ul>
+                        <li>Html</li>
+                        <li>CSS</li>
+                        <li>Express</li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>Experiencia n&ordm; 2</h3>
+                    <p>Crear Tienda de productos</p>
+                    <p>Durante 2 semanas</p>
+                    <ul>
+                        <li>html</li>
+                        <li>CSS</li>
+                        <li>GRID</li>
+                    </ul>
+                </li>
+                 <li>
+                    <h3>Experiencia n&ordm; 2</h3>
+                    <p>SQL:Tablas de base de datos</p>
+                    <p>Durante 2 semanas</p>
+                    <ul>
+                        <li>Tablas primarias</li>
+                        <li>Insercion de datos</li>
+                        <li>Relaciones</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div id="proyectos">
+            <h1>Proyectos</h1>
+            <ul>
+                <li>
+                 <h3>Proyecto 1:Página web personal</h3>
+
+            <p>
+                Desarrollo de una página web personal para presentar
+                mi información y conocimientos. 
+            </p>
+        
+            <ul>
+                <li>HTML</li>
+                <li>Formularios</li>
+           </ul>
+        </li>
+
+  		    <li>
+
+                <h3>Proyecto 2:Configuración de una máquina virtual</h3>
+
+            <p>
+                Instalación y configuración de un sistema operativo
+                Ubuntu dentro de una máquina virtual para realizar
+                prácticas de administración de sistemas.
+            </p>
+            
+            <ul>
+                <li>Ubuntu</li>
+                <li>Linux</li>
+                <li>RAID</li>
+            </ul>
+                </li>
+                <li>
+                    
+                    <h3>Proyecto 3</h3>
+                    <p>Creacion de pagina Github DiGi</p>
+                    <p>Durante 2 meses</p>
+                    <ul>
+                        <li>html</li>
+                        <li>CSS</li>
+                        <li>Github</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </main>
+    <footer>
+        <ul>
+            <li><a href="https://github.com" target="_blank">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>
