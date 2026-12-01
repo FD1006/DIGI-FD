@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2d1ddf29-f935-4fc2-b347-b445dc2dc2a6" name="Changes" comment="las dos pag son ind">
+      <change afterPath="$PROJECT_DIR$/Index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Curriculum/Curriculum.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/html.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/html.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;FD1006&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/FD1006/DIGI-FD&quot;,
+    &quot;accountId&quot;: &quot;426fe982-7cfe-43ff-84e3-68e497a6a0bb&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000038" />
+      <entry key="MS500" value="1.0015139788915783" />
+      <entry key="S2" value="1.3107086671027854" />
+      <entry key="S5" value="1.9439107876462483" />
+      <entry key="S10" value="2.382812327727817" />
+      <entry key="S30" value="3.6957910215571728" />
+      <entry key="S60" value="5.771486455636505" />
+      <entry key="M2" value="8.039790888982694" />
+      <entry key="M5" value="10.146427523827906" />
+      <entry key="M10" value="11.02123704621726" />
+      <entry key="M15" value="11.335351326668622" />
+      <entry key="M30" value="11.661451131139305" />
+      <entry key="H1" value="11.829139767462324" />
+      <entry key="H2" value="11.91416966408576" />
+      <entry key="H4" value="11.956984301937016" />
+      <entry key="D1" value="11.992816713957918" />
+      <entry key="W1" value="11.998973472818731" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8585654364377567" />
+      <entry key="MS500" value="0.9714217685174135" />
+      <entry key="S2" value="1.300059672753813" />
+      <entry key="S5" value="1.9370662715662563" />
+      <entry key="S10" value="2.3784325658573264" />
+      <entry key="S30" value="3.692011952911992" />
+      <entry key="S60" value="5.767419274914412" />
+      <entry key="M2" value="8.03655452333499" />
+      <entry key="M5" value="10.144685808551626" />
+      <entry key="M10" value="11.020273385265126" />
+      <entry key="M15" value="11.334686677069337" />
+      <entry key="M30" value="11.661107279965108" />
+      <entry key="H1" value="11.828964878671238" />
+      <entry key="H2" value="11.91408146846297" />
+      <entry key="H4" value="11.956940015001223" />
+      <entry key="D1" value="11.992809306422169" />
+      <entry key="W1" value="11.998972413951835" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LKmBBoldA7EIFFrlGb0a54hc5x" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.html.html.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/FernD.Oc/DIGI-FD&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="Index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/github repositorio/Index.html" useBuiltInWebServerPort="true">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JavaScript Debug.Index.html" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.26222.58" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2d1ddf29-f935-4fc2-b347-b445dc2dc2a6" name="Changes" comment="" />
+      <created>1793210995162</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793210995162</updated>
+      <workItem from="1793210996180" duration="1719000" />
+      <workItem from="1793293289238" duration="52000" />
+      <workItem from="1793724091337" duration="547000" />
+      <workItem from="1793810411718" duration="1206000" />
+      <workItem from="1793898455070" duration="1203000" />
+      <workItem from="1793973645056" duration="5000" />
+      <workItem from="1793973664280" duration="115000" />
+      <workItem from="1793973855884" duration="145000" />
+      <workItem from="1794324844672" duration="1190000" />
+      <workItem from="1794581246224" duration="2461000" />
+      <workItem from="1794841527559" duration="1245000" />
+      <workItem from="1794935582062" duration="363000" />
+      <workItem from="1794936227576" duration="2273000" />
+      <workItem from="1795712587557" duration="1285000" />
+      <workItem from="1795789307810" duration="393000" />
+    </task>
+    <task id="LOCAL-00001" summary="las dos pag son ind">
+      <option name="closed" value="true" />
+      <created>1793211184793</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1793211184794</updated>
+    </task>
+    <task id="LOCAL-00002" summary="las dos pag son ind">
+      <option name="closed" value="true" />
+      <created>1793724131306</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1793724131306</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="las dos pag son ind" />
+    <option name="LAST_COMMIT_MESSAGE" value="las dos pag son ind" />
+  </component>
+</project>
